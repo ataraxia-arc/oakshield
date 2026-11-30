@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1713,
+      "bodyTextHash": "bed590f933a24f607ba0a07b78c1182169559a3ea585c137e036d96b9cedc97c",
+      "bodyTextPrefix": "Skip to content Oakshield Overview Verify Registry Developers Co",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1685,
+      "bodyTextHash": "e0b8d85ca811dc930722479f2ddd1b6b23f921d1d175273bd0e21ea215af1ba7",
+      "bodyTextPrefix": "Skip to content Oakshield Connect Wallet disconnected Mainnet QI",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

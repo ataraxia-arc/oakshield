@@ -1,0 +1,30 @@
+{
+  "network": "QIE Testnet",
+  "chainId": 1983,
+  "status": "registry_verified",
+  "registry": "0x0295EB5b01EccB010b784429a28d50E4260D61cA",
+  "transactionHash": "0xb81a29fdd30ebf1acdff2ccfb36903f931f73e5f8eb001bf74cab1a3800415b4",
+  "blockNumber": 10060439,
+  "deployer": "0x7ccD0278e50E2aB1DD54021AE370f26ECDB210Ef",
+  "value": "0",
+  "receiptStatus": "success",
+  "compiler": "0.8.26",
+  "evm": "london",
+  "optimizer": { "enabled": true, "runs": 200, "viaIr": false },
+  "expectedRuntimeCodehash": "0x79f1de2ce6da0f355e67394835305b3c2d8fda29aa90cdd5b2c0ff20f3cd84c7",
+  "observedRuntimeCodehash": "0x79f1de2ce6da0f355e67394835305b3c2d8fda29aa90cdd5b2c0ff20f3cd84c7",
+  "creationBytecodeMatchesReviewedArtifact": true,
+  "constructorArguments": null,
+  "registryId": "0x8c940ba44d9a907b034e6bca1f753282ac27734513aaeb1e7d8d2f1f5e0bac20",
+  "publisherProjectCount": 0,
+  "artifactFingerprintRecomputed": true,
+  "releaseNote": {
+    "expectedRuntimeCodehash": "0x23cf1bc94d7fe640ef5966e43b8dcd41bd811daabb775a8910cd183f79a9dcc6",
+    "deployments": []
+  },
+  "explorer": "https://testnet.qie.digital/",
+  "explorerTransaction": "https://testnet.qie.digital/tx/0xb81a29fdd30ebf1acdff2ccfb36903f931f73e5f8eb001bf74cab1a3800415b4",
+  "explorerAddress": "https://testnet.qie.digital/address/0x0295EB5b01EccB010b784429a28d50E4260D61cA",
+  "sourceVerification": "not_available",
+  "reason": "Receipt, creation bytecode, runtime bytecode, and registryId were read from https://rpc1testnet.qie.digital/. No second registry was deployed. No fixture, project, or release transaction has been sent."
+}

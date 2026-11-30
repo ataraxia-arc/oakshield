@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1453,
+      "bodyTextHash": "78eaa65ce6a415ed9504a039117ef71e2c1e1c1db10f4d9ca344fd76c535f2a1",
+      "bodyTextPrefix": "Skip to content Oakshield Verify Docs Workspace Oakshield · Buil",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/staging-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1431,
+      "bodyTextHash": "226d49cd1650d9dda01e2d97e28bed77df9967480c4186c222d2ddccaad1d0fb",
+      "bodyTextPrefix": "Skip to content Oakshield Oakshield · Built on QIE Trust the ori",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/staging-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/staging-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

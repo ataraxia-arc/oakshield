@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="QIE Oakshield">
+  <rect width="16" height="16" rx="3.5" fill="#0C0E0D"/>
+  <path fill="#F5F5F2" d="M8 1.9 12.7 3.9v4.3c0 2.8-2 4.9-4.7 6-2.7-1.1-4.7-3.2-4.7-6V3.9L8 1.9z"/>
+  <path fill="#537B60" fill-rule="evenodd" d="M8 5.55m-2.25 0a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0M8 5.55m-.9 0a.9.9 0 1 0 1.8 0 .9.9 0 1 0-1.8 0"/>
+  <rect x="7.1" y="7.5" width="1.8" height="3.25" rx="0.45" fill="#62AD86"/>
+</svg>

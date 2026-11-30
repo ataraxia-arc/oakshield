@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Cx0BB4qO.js";import{t}from"./verify-panel-C4Jc8HDY.js";import{n}from"./index-DgdbQ7iO.js";var r=e();function i(){let e=n.useSearch();return(0,r.jsx)(`main`,{id:`main`,className:`mx-auto max-w-3xl px-5 py-8`,children:(0,r.jsx)(t,{initialQuery:e.q})})}export{i as component};

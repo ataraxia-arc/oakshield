@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1759,
+      "bodyTextHash": "49cf1dc49cee3e0beb9246351853b74653dc457b4576f9b0de8e3780a45c8862",
+      "bodyTextPrefix": "Skip to content Oakshield Overview Verify Registry Developers Co",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oakshield — Trust the origin. Verify the release.",
+      "hasCanvas": false,
+      "bodyTextLen": 1723,
+      "bodyTextHash": "48762bf35fbd4b9e3656d690c3ded7118ca21632677f4d82c83da909a6df1180",
+      "bodyTextPrefix": "Skip to content Oakshield Connect Wallet disconnected QIE Mainne",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}
